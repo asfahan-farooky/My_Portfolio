@@ -4,7 +4,7 @@ import {
   SiReact, SiHtml5, SiCss, SiTailwindcss, SiJavascript, 
   SiNodedotjs, SiExpress, SiPython, SiMongodb, 
   SiPostgresql, SiMysql, SiPostman, SiJupyter, SiGit, 
-  SiGithub, SiFigma
+  SiGithub, SiFigma, SiShopify, SiWordpress
 } from 'react-icons/si';
 import { FaCode, FaServer, FaTools } from 'react-icons/fa';
 
@@ -44,7 +44,8 @@ const skillCategories = [
       { name: 'Google Colab', level: 70, icon: SiJupyter, color: 'text-blue-500' },
       { name: 'Git', level: 95, icon: SiGit, color: 'text-orange-600' },
       { name: 'GitHub Actions', level: 80, icon: SiGithub, color: 'text-gray-700 dark:text-gray-300' },
-      { name: 'Figma', level: 82, icon: SiFigma, color: 'text-purple-500' },
+      { name: 'Shopify', level: 78, icon: SiShopify, color: 'text-green-600' },
+      { name: 'WordPress', level: 80, icon: SiWordpress, color: 'text-blue-500' },
       // { name: 'Jest', level: 78, icon: SiJest, color: 'text-red-600' },
     ]
   }

@@ -34,7 +34,7 @@ const Hero = () => {
               transition={{ delay: 0.3 }}
               className="text-4xl md:text-6xl lg:text-7xl font-bold mb-4"
             >
-              <span className="text-gradient">Md Asfahan</span>
+              <span className="text-gradient">Er. Md Asfahan</span>
             </motion.h1>
 
             <motion.div
